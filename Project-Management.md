@@ -26,7 +26,7 @@ The Bayes Impact team implemented week long sprints following Scrum to rapidly i
 
 * **Daily Standups** - We started each morning with a brief 15-minute meeting where each member of the team would discuss what they accomplished the day before, what they planned to accomplish on the current day, their goal for the sprint, and any blockers they may be experiencing. 
 
-* **Sprint Review and Planning** - At the end of our sprints, we would go demo the current state of the MVP with input of latest use feedback from the design team, sort open items by either adding them to the next sprint or discarding them if they are not a priority, and determine priority items for the following sprint.
+* **Sprint Review and Planning** - At the end of our sprints, we would go demo the current state of the MVP with input of latest user feedback from the design team, sort open items by either adding them to the next sprint or discarding them if they are not a priority, and determine priority items for the following sprint.
 
 ## **Project Milestones**
 We split the project up into three parallel pipelines: Data processing, front-end development, and user interface & user experience. The project milestones cover a 14-day period of two agile sprint cycles. 
