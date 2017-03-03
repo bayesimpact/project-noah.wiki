@@ -21,7 +21,7 @@ The following is a description of the technologies we used and how we used them 
 * **Docker:** We use Docker to easily deploy our application to any cloud service of choice. The biggest advantage is that we can guarantee that the application runs in exactly the same environment as it ran in during testing. We also do all local development within Docker containers, which reduces the setup of the development environment on a new computer two less than three commands on the terminal.
 * **Python Data Science Stack (Jupyter, Pandas, …):** Jupyter notebooks in combination with Pandas are the hammer and nail of every data scientist. We use it to investigate datasets and communicate. In order to make sure that our notebooks are of high quality, we strictly follow our in house style guide and currently develop a linter to automatically check for compliance with the style guide.
 
-**Services and Platforms** 
+**Services and Platforms:** 
 * **Firebase:** Firebase is a real-time database that comes with a set of other services that are convenient for prototyping a project like the current one, but also promises to scale to thousands of concurrent users. Firebase allowed us to host the app with a simple deployment of static assets.We also used Firebase as a real-time database that automatically pushes changes to all connected clients. This allows us to update in real-time the users that an administrator will be able to see on the map or to notify our notification handler backend that new SMS should be send out via Twilio. 
 * **AWS ECS:** We already have a cluster of nodes running to which we deploy containers for our other projects. So we created a new service on this cluster which always keeps one instance of the Docker container with our notification handler running. If we want to deploy a new version we simply have to kill a task of this service and it will recreate a task with the latest image of the backend container.
 * **CircleCI:** For continuous testing and deployment. When creating a new pull request on GitHub, CircleCI will automatically trigger a run of the whole Pipeline on CircleCI. Circle CI ensures that all containers are going to be built, the code is linted, tests are run, and Reviewable, Github and our Slack channel get notified of the result of this build. Moreover, A branch can only be merged if the build was successful.
@@ -29,10 +29,19 @@ The following is a description of the technologies we used and how we used them 
 * **AWS CloudWatch for ECS:** We use AWS CloudWatch for ECS for continuous monitoring. 
 * **Reviewable:** Reviewable was used for better reviews of Pull Requests than on GitHub. We have a strict review process with custom rules of when a PR counts as accepted. Reviewable lets us implement such a process, where a PR can only be merged after all line comments are answered by the submitter and approval is given by at least one reviewer. 
 
-**Data** 
+**Data:** 
+
 We investigated several of the APIs that were mentioned in the solicitation. We found one endpoint that contained warnings of different kind of hazards and we decided to use this single endpoint for our prototype. Details can be found in [these links.](https://github.com/bayesimpact/project-noah/tree/master/data_analysis/notebooks). Because the API endpoint fails with a HTTP 500 regularly, we did not set up a scheduled importer task yet. We are in communication with the providers of the API and will deploy a task to pull in fresh data at regular intervals as soon as the problems on their side are fixed.
 
 To import the data we use a Python script that pulls the data from an ArcGIS server, simplifies the shapes of the hazard polygons in order to save bandwidth and space in our database and import them into our Firebase database.
 
 
 # How to Run and Install On Another Machine 
+
+As we packaged all components of our application into docker containers, it is super easy to set up a local development environment after a dev [installed docker on their local machine.](https://www.docker.com/docker-mac)
+
+**Steps to run and install:**
+1. Start the frontend development environment with hot reloading with one single command: `docker-compose up frontend`
+2. Start the backend (sending SMS through Twilio) with `docker-compose up backend`. This command expects some environment variables to be set. These variables are the API keys that we factored out in order to make all code easily sharable in an open repository.
+3. Import new data from the ArcGIS server into the database with `docker-compose run --rm data-preparation python watches_importer.py data/watches.json`
+4. To run the environment for data manipulation and preparation with Jupyter notebooks on `localhost:8889`: docker-compose up data-preparation
