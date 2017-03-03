@@ -41,6 +41,7 @@ To import the data we use a Python script that pulls the data from an ArcGIS ser
 As we packaged all components of our application into docker containers, it is super easy to set up a local development environment after a dev [installed docker on their local machine.](https://www.docker.com/docker-mac)
 
 **Steps to run and install:**
+
 1. Start the frontend development environment with hot reloading with one single command: `docker-compose up frontend`
 
 2. Start the backend (sending SMS through Twilio) with `docker-compose up backend`. This command expects some environment variables to be set. These variables are the API keys that we factored out in order to make all code easily sharable in an open repository.
