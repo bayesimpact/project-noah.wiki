@@ -1,7 +1,7 @@
 We set out to build a simple emergency notification web tool that would meet the needs of both everyday users and administrators. We started with the users first.
 
 # Design Research
-## # **User Interviews**
+## **User Interviews**
 We firmly believe in starting with the people we are building for. So, we defined two users for emergency and non-emergency notifications: notification recipients - outdoor enthusiasts, tourists, locals - and notification administrators - city or state officials. 
 
 We reached out to individuals who worked in emergency response and learned that few, if any, tools exists that allow officials to ping individuals who are nearing dangerous areas or situations.
@@ -25,8 +25,7 @@ Project Noah is a simple, intuitive, real-time map that can notify users via tex
 * **Mobile Integration** - users often do not have a computer available when far from their home or office
 * **Admin Access** - city or state administrators can easily see users real-time on a map relative to hazards. They can then select a hazard and send a warning to all users nearby to preempt a dangerous situation
 
-
-# ## Prototyping
+# Prototyping
 ## **MVP**
 _Design MVP_: The first mockups were crude, clickable mockups using Balsamiq. The intention was to show a few users a clickable demo without attention or focus on design, but rather basic functionality and user flow.
 
@@ -34,26 +33,26 @@ _Production MVP_: Our first functioning prototype eas delivered at the end of Sp
 
 **Feedback and Product Iterations**
 Our functioning prototype quickly started evolving with input from user feedback: 
-_Version 1_
+**_Version 1_**
 ![Version 1](https://lh3.googleusercontent.com/28lySM8T0usxPxuEqwUzzEp3jJV332ykXesqf9kknsefebUGsjUkfXy4IaAXf7PvIYv423S2MFouHjM=s800)
-_User Feedback_
+**_User Feedback_**
 There are no other hazards on the map, are there only one type of hazard captured?
 Too many tabs, makes it difficult to focus on the app
 “Sign up” needs to be more clear that a user would be signing up for text messages
 
-_Version 2_
+**_Version 2_**
 The design team created a new design, simpler and easier to navigate by removing tabs and adding more data (hazards). In addition, the sign-up button was removed in favor of a mandatory sign up before using the app.
 ![Version 2](https://lh6.googleusercontent.com/lUdZr8wcxtLZlFQohdSzU9QOMdKXFDrs7GCr20sOy4KqtUpNaHfgjElwxXKugKM7RsejlfU-gSa4rNA=w2560-h1290-rw)
-_User Feedback_
+**_User Feedback_**
 “HATE that I have to sign up first to use the app!” 
 Labeling each hazard will make the map confusing to read
 Not all hazards are going to be circles, isn’t this inaccurate?
 
-Version 3: 
+**_Version 3_** 
 There was a strong reaction across the board in creating a mandatory sign up before using the application - something our design team believed to be a standard request of a user. We came decided to make sign-in optional to receive the benefit of the alert text. Version 3 was our first production level deployment for our application - at the end of Sprint 1.
 ![Version 3](https://lh4.googleusercontent.com/7GuXC21x5N4oaFUzi4XvI7Chagi3mvue_-YOLTYfWivuIqrdulW18tS6WFLUXWawomgwdGvDKXtWUUE=w2560-h1290-rw)
 
-User Feedback:
+**_User Feedback_**
 “...the simplicity is nice!”
 Hazards are much more accurate representations of real world scenarios
 The aesthetic feels plain and not exciting 
@@ -68,6 +67,6 @@ Our key value in creating Project Noah was to create a simple design that would 
 **User View** - simple, intuitive navigation with a map legend and clickable hazards for detailed information.
 ![User View](https://lh3.googleusercontent.com/yXGTl1ggSGT720jX3_1VB6klk5j9dSpPG17CoC2501yeCe4YvPUccdH_reUyoxt9tjkALpvbZUkwvYk=w2560-h1290-rw)
 
-Admin View - allows local, city, and state administrators to text individuals if proximity to a hazard becomes dangerous.
+**Admin View** - allows local, city, and state administrators to text individuals if proximity to a hazard becomes dangerous.
 ![Admin View](https://lh4.googleusercontent.com/CbqBfF3TxgKQdMs_92Hjr5LPXOs5B9Zw8i3yuy0VLQ4rLFGkFKpDbcXv4ajccQLwL-63xLo1cCPDI5M=w2560-h1290-rw)
 
