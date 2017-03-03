@@ -1,6 +1,6 @@
 The Project Management page covers the Project Noah team, our Agile approach, project milestones, and management tools used.
 
-**Project Noah Team**
+## **Project Noah Team**
 
 Stephan Gabler, Technical Architect and primary project leader who was accountable for the product development, delivery, and final submission.
 Mehdi Jamei, Delivery Manager. 
@@ -8,7 +8,7 @@ Brian Lewis, Interaction Designer / User Researcher / Usability Tester.
 Guillaume Chaslot, Backend Web Developer.
 Kirtan Upadhyaya, Product Manager.
 
-**Agile Approach**
+## **Agile Approach**
 
 The Bayes Impact team implemented week long sprints following Scrum to rapidly iterate and test product mockups.
 
@@ -24,13 +24,12 @@ The Bayes Impact team implemented week long sprints following Scrum to rapidly i
 
 * **Sprint Review and Planning** - At the end of our sprints, we would go demo the current state of the MVP with input of latest use feedback from the design team, sort open items by either adding them to the next sprint or discarding them if they are not a priority, and determine priority items for the following sprint.
 
-**Project Milestones**
+## **Project Milestones**
 We split the project up into three parallel pipelines: Data processing, front-end development, and user interface & user experience.
 
-[Project Milestones](https://drive.google.com/open?id=0B-velHZJGPpON2lhcFFmVUVLWFk)
+![Project Milestone](https://lh5.googleusercontent.com/jMh4UfVl2ljUJp2OxJAh8_J0gTXBleekYHJVCCSgVDP7GFpDGb3CWKcctEgI2LgzWAgP44b1yBgQ38M=w2560-h1290-rw)
 
-
-**Tools**
+## **Tools**
 
 We used many project management tools to collaborate on Project Noah:
 
