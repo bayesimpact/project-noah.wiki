@@ -12,6 +12,8 @@ Guillaume Chaslot, Backend Web Developer.
 
 Kirtan Upadhyaya, Product Manager.
 
+Pascal Corpet, Backend Web Developer.
+
 ## **Agile Approach**
 
 The Bayes Impact team implemented week long sprints following Scrum to rapidly iterate and test product mockups. We ran three, 1-week long sprints, starting with Sprint 0 (defined below). Stephan Gabler was the Scrum Master who managed daily standups, backlog grooming, and sprint planning sessions. 
