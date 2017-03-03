@@ -42,6 +42,10 @@ As we packaged all components of our application into docker containers, it is s
 
 **Steps to run and install:**
 1. Start the frontend development environment with hot reloading with one single command: `docker-compose up frontend`
+
 2. Start the backend (sending SMS through Twilio) with `docker-compose up backend`. This command expects some environment variables to be set. These variables are the API keys that we factored out in order to make all code easily sharable in an open repository.
+
 3. Import new data from the ArcGIS server into the database with `docker-compose run --rm data-preparation python watches_importer.py data/watches.json`
-4. To run the environment for data manipulation and preparation with Jupyter notebooks on `localhost:8889`: docker-compose up data-preparation
+
+4. To run the environment for data manipulation and preparation with Jupyter notebooks on ``localhost:8889: docker-compose up data-preparation`
+
