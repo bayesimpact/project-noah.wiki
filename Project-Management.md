@@ -31,7 +31,7 @@ The Bayes Impact team implemented week long sprints following Scrum to rapidly i
 ## **Project Milestones**
 We split the project up into three parallel pipelines: Data processing, front-end development, and user interface & user experience. The project milestones cover a 14-day period of two agile sprint cycles. 
 
-![Project Milestone](https://lh5.googleusercontent.com/jMh4UfVl2ljUJp2OxJAh8_J0gTXBleekYHJVCCSgVDP7GFpDGb3CWKcctEgI2LgzWAgP44b1yBgQ38M=w2560-h1290-rw)
+![Project Milestone](https://cloud.githubusercontent.com/assets/7952712/23568690/83d3c990-0010-11e7-912e-460d474ec3f8.png)
 
 ## **Tools**
 
