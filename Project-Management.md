@@ -3,9 +3,13 @@ The Project Management page covers the Project Noah team, our Agile approach, pr
 ## **Project Noah Team**
 
 Stephan Gabler, Technical Architect and primary project leader who was accountable for the product development, delivery, and final submission.
+
 Mehdi Jamei, Delivery Manager. 
+
 Brian Lewis, Interaction Designer / User Researcher / Usability Tester.
+
 Guillaume Chaslot, Backend Web Developer.
+
 Kirtan Upadhyaya, Product Manager.
 
 ## **Agile Approach**
