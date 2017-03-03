@@ -3,12 +3,21 @@ We default open source for all of our work. As such, we are happy to outline our
 # Schematic 
 (insert image) 
 (insert image) 
-## Application architecture
+**Application architecture**
 The application using the React framework to build an easily maintainable and a interactive single page application. We decided to use Google’s Firebase PaaS to get simple hosting, authentication and authentication out of the box. After the static files of the application are build in a Docker container by our CI system, they are deployed to Firebase hosting to be accessible by the client. The client furthermore uses Mapbox for an interactive map and the Google places API for lockup of geographic coordinates. Firebase has the advantage of automated realtime syncing of data, which allows us to show new users and hazards in the admin view as soon as they get added to the database. 
 The second part of the application is a node.js application running in a Docker container in Amazons’s Elastic Container Service. Also here the real-time nature of Firebase is of advantage which allowed us to easily implement a message queue for SMS notifications. As soon as the client creates a new entry in the notifications collection on Firebase, the backend get’s notified of this new entry and uses the information in it to send an notification through the Twilio API.
 
 
 # Technology Stack
+The following is a description of the technologies we used and how we used them to create this prototype. 
+* **React:** Frontend framework for single page applications. Usually used in combination with a Flux framework. We decided to not include any Flux implementation due to the simplicity of the project and the reactive nature of the real-time Firebase Database. We simply build an ad-hoc layer around the Firebase API, which would be replaced by a more explicit and better maintainable Redux store in case this project increases in complexity.
+* **Webpack:** A build system for web applications that we use to compile the code from JSX to javascript, to include CSS assets, etc… It also comes with a convenient development server that features hot reloading of the application on file changes.
+* **Eslint:** We use extensive and strict linters on all of our projects to simplify adherence to coding standards and automatically check for best practices. 
+* **Jest:** A test runner that can be setup with minimal configuration that features a great watch mode to continuously execute tests during development
+* **Targaryan:** A library that lets us write tests against the security rules of Firebase.
+* **Firebase:** Firebase is a real-time database that comes with a set of other services that are convenient for prototyping a project like the current one, but also promises to scale to thousands of concurrent users. Firebase allowed us to host the app with a simple deployment of static assets.We also used Firebase as a real-time database that automatically pushes changes to all connected clients. This allows us to update in real-time the users that an administrator will be able to see on the map or to notify our notification handler backend that new SMS should be send out via Twilio.
+* **Docker:** We use Docker to easily deploy our application to any cloud service of choice. The biggest advantage is that we can guarantee that the application runs in exactly the same environment as it ran in during testing. We also do all local development within Docker containers, which reduces the setup of the development environment on a new computer two less than three commands on the terminal.
+* **Python Data Science Stack (Jupyter, Pandas, …):** Jupyter notebooks in combination with Pandas are the hammer and nail of every data scientist. We use it to investigate datasets and communicate. In order to make sure that our notebooks are of high quality, we strictly follow our in house style guide and currently develop a linter to automatically check for compliance with the style guide. 
 
 
 # How to Run and Install On Another Machine 
