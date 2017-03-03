@@ -35,6 +35,10 @@ We investigated several of the APIs that were mentioned in the solicitation. We 
 
 To import the data we use a Python script that pulls the data from an ArcGIS server, simplifies the shapes of the hazard polygons in order to save bandwidth and space in our database and import them into our Firebase database.
 
+#Continuous Integration Flow
+Our continuous delivery process is build around Github and CircleCi. As soon as a new Pull Request gets created on Github, a new testing and build process is triggered on CircleCI. Additionally the review assigned to the PR is notified via reviewable.io. We decided to use Reviewable instead of github because it gives us more control over the acceptance criteria of a pull request. When the build process was successful and the PR was accepted by at least one reviewer, the feature branch can be merged into master. The merge into master will trigger the deployment pipeline, which first will build again the containers, then run the linters and the tests again to check that nothing went wrong during the merge. If that was successful, the container of the backend is pushed to the Docker Hub registry and Amazon’s container service ECS will get notified that a new version of the backend is ready for deployment. ECS will automatically start running this new task in our AWS cluster. In a second step the static files for the client application are built in a Docker container and directly pushed to Firebase hosting. The third step is to deploy the Firebase database rules to the Firebase real-time database to make sure that data is only accessible to authorized users. We wrote extensive tests to guarantee the correctness of our database access rules.
+
+![](https://cloud.githubusercontent.com/assets/196905/23567553/18993f7e-0057-11e7-9259-71b58d6ec952.png)
 
 # How to Run and Install On Another Machine 
 
@@ -48,5 +52,5 @@ As we packaged all components of our application into docker containers, it is s
 
 3. Import new data from the ArcGIS server into the database with `docker-compose run --rm data-preparation python watches_importer.py data/watches.json`
 
-4. To run the environment for data manipulation and preparation with Jupyter notebooks on ``localhost:8889: docker-compose up data-preparation`
+4. To run the environment for data manipulation and preparation with Jupyter notebooks on `localhost:8889: docker-compose up data-preparation`
 
