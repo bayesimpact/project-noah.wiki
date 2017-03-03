@@ -34,7 +34,7 @@ _Production MVP_: Our first functioning prototype eas delivered at the end of Sp
 **Feedback and Product Iterations**
 Our functioning prototype quickly started evolving with input from user feedback: 
 **_Version 1_**
-![Version 1](https://lh3.googleusercontent.com/28lySM8T0usxPxuEqwUzzEp3jJV332ykXesqf9kknsefebUGsjUkfXy4IaAXf7PvIYv423S2MFouHjM=s800)
+![Version 1](https://cloud.githubusercontent.com/assets/7952712/23568691/83d41f08-0010-11e7-9dc9-73d1ce4ad3cb.png)
 **_User Feedback_**
 There are no other hazards on the map, are there only one type of hazard captured?
 Too many tabs, makes it difficult to focus on the app
@@ -42,7 +42,7 @@ Too many tabs, makes it difficult to focus on the app
 
 **_Version 2_**
 The design team created a new design, simpler and easier to navigate by removing tabs and adding more data (hazards). In addition, the sign-up button was removed in favor of a mandatory sign up before using the app.
-![Version 2](https://lh6.googleusercontent.com/lUdZr8wcxtLZlFQohdSzU9QOMdKXFDrs7GCr20sOy4KqtUpNaHfgjElwxXKugKM7RsejlfU-gSa4rNA=w2560-h1290-rw)
+![Version 2](https://cloud.githubusercontent.com/assets/7952712/23568688/83d34c40-0010-11e7-837a-cb309fc233af.png)
 **_User Feedback_**
 “HATE that I have to sign up first to use the app!” 
 Labeling each hazard will make the map confusing to read
@@ -50,7 +50,7 @@ Not all hazards are going to be circles, isn’t this inaccurate?
 
 **_Version 3_** 
 There was a strong reaction across the board in creating a mandatory sign up before using the application - something our design team believed to be a standard request of a user. We came decided to make sign-in optional to receive the benefit of the alert text. Version 3 was our first production level deployment for our application - at the end of Sprint 1.
-![Version 3](https://lh4.googleusercontent.com/7GuXC21x5N4oaFUzi4XvI7Chagi3mvue_-YOLTYfWivuIqrdulW18tS6WFLUXWawomgwdGvDKXtWUUE=w2560-h1290-rw)
+![Version 3](https://cloud.githubusercontent.com/assets/7952712/23568692/83e74ccc-0010-11e7-81a6-c8e398f65ade.png)
 
 **_User Feedback_**
 “...the simplicity is nice!”
@@ -65,8 +65,8 @@ The final version of the application was a production-ready deployment and avail
 Our key value in creating Project Noah was to create a simple design that would allow users to view their location relative to a hazard, feature reliable data via real-time extracted data, allow for easy SMS texting for administrators and be mobile-integrated. Our final version achieved our initial product specification with remarkable results.
 
 **User View** - simple, intuitive navigation with a map legend and clickable hazards for detailed information.
-![User View](https://lh3.googleusercontent.com/yXGTl1ggSGT720jX3_1VB6klk5j9dSpPG17CoC2501yeCe4YvPUccdH_reUyoxt9tjkALpvbZUkwvYk=w2560-h1290-rw)
+![User View](https://cloud.githubusercontent.com/assets/7952712/23568687/83d33b9c-0010-11e7-9b77-4e6f66351202.png)
 
 **Admin View** - allows local, city, and state administrators to text individuals if proximity to a hazard becomes dangerous.
-![Admin View](https://lh4.googleusercontent.com/CbqBfF3TxgKQdMs_92Hjr5LPXOs5B9Zw8i3yuy0VLQ4rLFGkFKpDbcXv4ajccQLwL-63xLo1cCPDI5M=w2560-h1290-rw)
+![Admin View](https://cloud.githubusercontent.com/assets/7952712/23568689/83d3772e-0010-11e7-9738-17c991c6174a.png)
 
