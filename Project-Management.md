@@ -25,7 +25,7 @@ The Bayes Impact team implemented week long sprints following Scrum to rapidly i
 * **Sprint Review and Planning** - At the end of our sprints, we would go demo the current state of the MVP with input of latest use feedback from the design team, sort open items by either adding them to the next sprint or discarding them if they are not a priority, and determine priority items for the following sprint.
 
 **Project Milestones**
-We split the project up into three parallel pipelines: Data processing, front end development, and user interface & user experience.
+We split the project up into three parallel pipelines: Data processing, front-end development, and user interface & user experience.
 
 [image]
 
