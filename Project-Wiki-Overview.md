@@ -4,6 +4,6 @@ Welcome to the Bayes Impact Project Noah Wiki page. This page outlines a detaile
 
 **[Project Management](https://github.com/bayesimpact/project-noah/wiki/Project-Management)** - Here you can find information about our team, our Agile process, timeline and milestones, and our planning documents.
 
-**[Technical Approach](https://github.com/bayesimpact/project-noah/wiki/Technical-Approach)** - We default open source for all of our work. As such, we are happy to outline our engineering plan, our technology stack of open source tools and technologies, and our data ingestion techniques.
+**[Technical Approach](https://github.com/bayesimpact/project-noah/wiki/Technical-Approach)** - In this section, we discuss our engineering plan, our technology stack of open source tools and technologies, and our data ingestion techniques.
 
 **[Project Requirements](https://github.com/bayesimpact/project-noah/wiki/Project-Requirements)** - Here we cover each point of the RFI to demonstrate our holistic response.
